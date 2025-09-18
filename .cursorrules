@@ -1,0 +1,14 @@
+# package manager
+
+use pnpm
+
+
+# node version
+
+use version version 22
+
+use nvm to use the correct node version
+
+```
+nvm use 22
+``
